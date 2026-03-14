@@ -1,0 +1,139 @@
+.bm-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.bm-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bm-row {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.15s ease;
+}
+
+.bm-row:hover {
+  border-color: var(--border-bright);
+}
+
+.bm-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bm-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.bm-repo {
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.bm-num {
+  font-size: 11px;
+  color: var(--text-dimmer);
+}
+
+.bm-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.bm-score {
+  font-size: 12px;
+  color: var(--accent-bright);
+  background: var(--accent-glow);
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.bm-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.4;
+  transition: color 0.15s;
+  display: block;
+}
+
+.bm-title:hover {
+  color: var(--accent-bright);
+}
+
+.bm-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.bm-notes-section {
+  margin-top: 4px;
+}
+
+.notes-display {
+  padding: 8px 12px;
+  background: var(--bg3);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  cursor: text;
+  min-height: 36px;
+  transition: border-color 0.15s;
+}
+
+.notes-display:hover {
+  border-color: var(--accent);
+}
+
+.notes-text {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.5;
+  white-space: pre-wrap;
+  font-family: var(--mono);
+}
+
+.notes-placeholder {
+  font-size: 12px;
+  color: var(--text-dimmer);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--mono);
+}
+
+.notes-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.notes-input {
+  resize: vertical;
+  font-size: 13px;
+  font-family: var(--mono);
+  line-height: 1.5;
+}
+
+.bm-footer {
+  padding-top: 4px;
+  border-top: 1px solid var(--border);
+}

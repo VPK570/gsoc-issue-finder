@@ -1,0 +1,147 @@
+.token-status-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.status-ok {
+  background: var(--green-dim);
+  border: 1px solid rgba(74,222,128,0.2);
+  color: var(--green);
+}
+
+.status-warn {
+  background: var(--yellow-dim);
+  border: 1px solid rgba(251,191,36,0.2);
+  color: var(--yellow);
+}
+
+.config-card {
+  max-width: 640px;
+}
+
+.config-desc {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.config-desc strong {
+  color: var(--text);
+}
+
+.config-field {
+  margin-bottom: 16px;
+}
+
+.config-field label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--text-dimmer);
+  margin-bottom: 8px;
+  font-family: var(--mono);
+}
+
+.token-input-wrap {
+  position: relative;
+}
+
+.token-input-wrap .input {
+  padding-right: 40px;
+}
+
+.toggle-vis {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-dimmer);
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  transition: color 0.15s;
+}
+
+.toggle-vis:hover { color: var(--text); }
+
+.config-error {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--red);
+  font-size: 12px;
+  margin-bottom: 12px;
+  font-family: var(--mono);
+}
+
+.config-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.token-steps {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.token-steps a {
+  color: var(--accent-bright);
+  transition: color 0.15s;
+}
+
+.token-steps a:hover { color: var(--accent); }
+
+.token-steps strong { color: var(--text); }
+.token-steps em { color: var(--text-dimmer); }
+
+.token-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-dimmer);
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  line-height: 1.5;
+}
+
+.token-note svg { flex-shrink: 0; margin-top: 1px; }
+
+.rate-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rate-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.rate-row:hover { background: var(--bg3); }

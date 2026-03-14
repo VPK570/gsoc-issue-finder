@@ -1,0 +1,130 @@
+.add-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.repo-error {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--red);
+  font-size: 12px;
+  margin-top: 8px;
+  font-family: var(--mono);
+}
+
+.presets-section {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.presets-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--text-dimmer);
+  font-family: var(--mono);
+  margin-bottom: 10px;
+}
+
+.presets-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.preset-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  color: var(--text-dim);
+  font-family: var(--mono);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.preset-chip:hover {
+  border-color: var(--accent);
+  color: var(--accent-bright);
+  background: var(--accent-glow);
+}
+
+.repo-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.repo-list-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 18px;
+  background: var(--bg3);
+  border-bottom: 1px solid var(--border);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--text-dimmer);
+  font-family: var(--mono);
+}
+
+.repo-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  gap: 16px;
+  transition: background 0.12s;
+}
+
+.repo-row:last-child { border-bottom: none; }
+.repo-row:hover { background: var(--bg3); }
+
+.repo-inactive {
+  opacity: 0.5;
+}
+
+.repo-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.repo-icon {
+  color: var(--text-dimmer);
+  flex-shrink: 0;
+}
+
+.repo-url {
+  font-size: 14px;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.repo-added {
+  font-size: 11px;
+  color: var(--text-dimmer);
+  margin-top: 2px;
+  font-family: var(--mono);
+}
+
+.repo-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
